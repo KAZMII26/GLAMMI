@@ -1,0 +1,787 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GLAMMI | Your Wardrobe. Your Style.</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ================= WELCOME PAGE ================= -->
+
+    <section id="welcome-page" class="page active">
+
+        <nav class="welcome-nav">
+            <h1 class="logo">GLAMMI<span>.</span></h1>
+            <button class="nav-login" onclick="showPage('login-page')">
+                Login
+            </button>
+        </nav>
+
+        <div class="welcome-content">
+
+            <div class="welcome-text">
+                <p class="eyebrow">YOUR PERSONAL FASHION SPACE</p>
+
+                <h1>
+                    Your wardrobe.<br>
+                    <span>Your rules.</span>
+                </h1>
+
+                <p>
+                    Discover your style, create beautiful outfits
+                    and make every day a fashionable one.
+                </p>
+
+                <button class="primary-btn"
+                    onclick="showPage('register-page')">
+                    Get Started <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+                <p class="login-text">
+                    Already a member?
+                    <a href="#" onclick="showPage('login-page')">Login</a>
+                </p>
+            </div>
+
+            <div class="welcome-image">
+                <img
+                    src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=900"
+                    alt="Fashion editorial inspiration">
+            </div>
+
+        </div>
+
+        <div class="welcome-footer">
+            STYLE IS A WAY TO SAY WHO YOU ARE.
+        </div>
+
+    </section>
+
+
+    <!-- ================= LOGIN PAGE ================= -->
+
+    <section id="login-page" class="page auth-page">
+
+        <div class="auth-container">
+
+            <div class="auth-image">
+                <img
+                    src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=900"
+                    alt="Fashion models">
+            </div>
+
+            <div class="auth-form">
+
+                <h1 class="logo">GLAMMI<span>.</span></h1>
+
+                <p class="eyebrow">WELCOME BACK</p>
+
+                <h2>Let's get you styled.</h2>
+
+                <p class="form-description">
+                    Login to continue your fashion journey.
+                </p>
+
+                <form id="login-form">
+
+                    <label for="login-username">Username</label>
+                    <input type="text" id="login-username"
+                        placeholder="Enter your username" required>
+
+                    <label for="login-password">Password</label>
+                    <input type="password" id="login-password"
+                        placeholder="Enter your password" required>
+
+                    <button type="submit" class="primary-btn full-btn">
+                        Login
+                    </button>
+
+                </form>
+
+                <p class="form-switch">
+                    Don't have an account?
+                    <a href="#" onclick="showPage('register-page')">
+                        Register
+                    </a>
+                </p>
+
+                <button class="back-btn"
+                    onclick="showPage('welcome-page')">
+                    <i class="fa-solid fa-arrow-left"></i> Back
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= REGISTER PAGE ================= -->
+
+    <section id="register-page" class="page auth-page">
+
+        <div class="auth-container">
+
+            <div class="auth-image">
+                <img
+                    src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=900"
+                    alt="Fashion inspiration">
+            </div>
+
+            <div class="auth-form">
+
+                <h1 class="logo">GLAMMI<span>.</span></h1>
+
+                <p class="eyebrow">JOIN THE GLAMMI COMMUNITY</p>
+
+                <h2>Create your account.</h2>
+
+                <p class="form-description">
+                    Your personal fashion journey starts here.
+                </p>
+
+                <form id="register-form">
+
+                    <label for="register-name">Full Name</label>
+                    <input type="text" id="register-name"
+                        placeholder="Your full name" required>
+
+                    <label for="register-username">Username</label>
+                    <input type="text" id="register-username"
+                        placeholder="Choose a username" required>
+
+                    <label for="register-email">Email Address</label>
+                    <input type="email" id="register-email"
+                        placeholder="Enter your email" required>
+
+                    <label for="register-password">Password</label>
+                    <input type="password" id="register-password"
+                        placeholder="Create a password" required>
+
+                    <button type="submit" class="primary-btn full-btn">
+                        Create Account
+                    </button>
+
+                </form>
+
+                <p class="form-switch">
+                    Already have an account?
+                    <a href="#" onclick="showPage('login-page')">
+                        Login
+                    </a>
+                </p>
+
+                <button class="back-btn"
+                    onclick="showPage('welcome-page')">
+                    <i class="fa-solid fa-arrow-left"></i> Back
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= PERSONAL STYLE SETUP ================= -->
+
+    <section id="style-setup-page" class="page">
+
+        <div class="setup-container">
+
+            <h1 class="logo">GLAMMI<span>.</span></h1>
+
+            <p class="eyebrow">LET'S GET TO KNOW YOUR STYLE</p>
+
+            <h2>Your Style DNA</h2>
+
+            <p>
+                Tell us a little about yourself so we can
+                make your fashion experience more personal.
+            </p>
+
+            <form id="style-form">
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="gender">How do you identify?</label>
+                        <select id="gender">
+                            <option value="">Choose an option</option>
+                            <option>Female</option>
+                            <option>Male</option>
+                            <option>Non-binary</option>
+                            <option>Prefer not to say</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="body-shape">Body Shape</label>
+                        <select id="body-shape">
+                            <option value="">Select body shape</option>
+                            <option>Hourglass</option>
+                            <option>Pear</option>
+                            <option>Apple</option>
+                            <option>Rectangle</option>
+                            <option>Inverted Triangle</option>
+                            <option>Not Sure</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="height">Height (cm)</label>
+                        <input type="number" id="height"
+                            placeholder="e.g. 165" min="50" max="250">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="skin-tone">Skin Tone</label>
+                        <select id="skin-tone">
+                            <option value="">Select skin tone</option>
+                            <option>Fair</option>
+                            <option>Light</option>
+                            <option>Medium</option>
+                            <option>Tan</option>
+                            <option>Deep</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="undertone">Undertone</label>
+                        <select id="undertone">
+                            <option value="">Select undertone</option>
+                            <option>Warm</option>
+                            <option>Cool</option>
+                            <option>Neutral</option>
+                            <option>Olive</option>
+                            <option>Not Sure</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="preferred-fit">Preferred Fit</label>
+                        <select id="preferred-fit">
+                            <option value="">Choose your fit</option>
+                            <option>Oversized</option>
+                            <option>Regular</option>
+                            <option>Fitted</option>
+                            <option>Depends on outfit</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="style-preference">Favourite Style</label>
+                        <select id="style-preference">
+                            <option value="">Choose your style</option>
+                            <option>Minimalist</option>
+                            <option>Streetwear</option>
+                            <option>Old Money</option>
+                            <option>Casual</option>
+                            <option>Classy</option>
+                            <option>Vintage</option>
+                            <option>Sporty</option>
+                            <option>Traditional</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="favourite-colour">Favourite Colour</label>
+                        <select id="favourite-colour">
+                            <option value="">Choose a colour</option>
+                            <option>Black</option>
+                            <option>White</option>
+                            <option>Brown</option>
+                            <option>Beige</option>
+                            <option>Pink</option>
+                            <option>Blue</option>
+                            <option>Green</option>
+                            <option>Red</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <p class="optional-note">
+                    Your answers are optional and can be updated later.
+                </p>
+
+                <button type="submit" class="primary-btn full-btn">
+                    Create My Style Profile
+                </button>
+
+                <button type="button" class="back-btn"
+                    onclick="skipStyleSetup()">
+                    Skip for now
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= MAIN APPLICATION ================= -->
+
+    <section id="app-page" class="page">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <h1 class="logo">GLAMMI<span>.</span></h1>
+
+            <p class="sidebar-label">MENU</p>
+
+            <nav class="sidebar-nav">
+
+                <a href="#" class="nav-link active"
+                    data-section="dashboard">
+                    <i class="fa-solid fa-house"></i> Dashboard
+                </a>
+
+                <a href="#" class="nav-link"
+                    data-section="match-outfit">
+                    <i class="fa-solid fa-shirt"></i> Match Outfit
+                </a>
+
+                <a href="#" class="nav-link"
+                    data-section="discover">
+                    <i class="fa-solid fa-images"></i> Discover
+                </a>
+
+                <a href="#" class="nav-link"
+                    data-section="style-search">
+                    <i class="fa-solid fa-magnifying-glass"></i> Style Search
+                </a>
+
+                <a href="#" class="nav-link"
+                    data-section="wardrobe">
+                    <i class="fa-solid fa-layer-group"></i> My Wardrobe
+                </a>
+
+                <a href="#" class="nav-link"
+                    data-section="planner">
+                    <i class="fa-solid fa-calendar-days"></i> Outfit Planner
+                </a>
+
+                <a href="#" class="nav-link"
+                    data-section="favourites">
+                    <i class="fa-regular fa-heart"></i> Favourites
+                </a>
+
+                <a href="#" class="nav-link"
+                    data-section="profile">
+                    <i class="fa-regular fa-user"></i> My Profile
+                </a>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+                <button id="logout-btn" class="logout-btn">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                    Logout
+                </button>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+
+        <main class="main-content">
+
+            <header class="topbar">
+
+                <div>
+                    <p class="eyebrow">YOUR PERSONAL FASHION SPACE</p>
+                    <h2 id="section-heading">Dashboard</h2>
+                </div>
+
+                <div class="topbar-user">
+                    <span id="topbar-username">Hello, Fashionista!</span>
+                    <i class="fa-regular fa-circle-user"></i>
+                </div>
+
+            </header>
+
+
+            <!-- DASHBOARD -->
+
+            <section id="dashboard" class="app-section active">
+
+                <div class="hero-banner">
+
+                    <div>
+                        <p class="eyebrow">YOUR STYLE JOURNEY STARTS HERE</p>
+
+                        <h1>
+                            Hello, <span id="dashboard-name">Fashionista</span>!
+                        </h1>
+
+                        <p>
+                            Ready to create something beautiful today?
+                        </p>
+
+                        <button class="primary-btn"
+                            data-go="match-outfit">
+                            Create an Outfit
+                        </button>
+                    </div>
+
+                    <img
+                        src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=700"
+                        alt="Fashion inspiration">
+
+                </div>
+
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">EXPLORE YOUR STYLE</p>
+                        <h2>Your Fashion Space</h2>
+                    </div>
+                </div>
+
+                <div class="dashboard-cards">
+
+                    <div class="dashboard-card" data-go="wardrobe">
+                        <i class="fa-solid fa-shirt"></i>
+                        <h3>My Wardrobe</h3>
+                        <p>Organise your favourite pieces.</p>
+                    </div>
+
+                    <div class="dashboard-card" data-go="match-outfit">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        <h3>Match Outfit</h3>
+                        <p>Create looks that feel like you.</p>
+                    </div>
+
+                    <div class="dashboard-card" data-go="discover">
+                        <i class="fa-solid fa-heart"></i>
+                        <h3>Discover</h3>
+                        <p>Find your next fashion inspiration.</p>
+                    </div>
+
+                    <div class="dashboard-card" data-go="planner">
+                        <i class="fa-solid fa-calendar-check"></i>
+                        <h3>Outfit Planner</h3>
+                        <p>Plan your looks ahead of time.</p>
+                    </div>
+
+                </div>
+
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">MADE FOR YOUR STYLE</p>
+                        <h2>Style Inspiration</h2>
+                    </div>
+                    <button class="text-btn" data-go="discover">
+                        Explore All
+                    </button>
+                </div>
+
+                <div id="dashboard-inspiration"
+                    class="inspiration-grid"></div>
+
+            </section>
+
+
+            <!-- MATCH OUTFIT -->
+
+            <section id="match-outfit" class="app-section">
+
+                <div class="section-intro">
+                    <p class="eyebrow">CREATE YOUR OWN LOOK</p>
+                    <h1>Match Outfit</h1>
+                    <p>Mix, match and discover your next favourite outfit.</p>
+                </div>
+
+                <div class="outfit-layout">
+
+                    <div class="outfit-preview">
+                        <h2>Your Outfit</h2>
+
+                        <div id="outfit-result">
+                            <p>Your selected clothes will appear here.</p>
+                        </div>
+
+                        <button id="save-outfit-btn"
+                            class="primary-btn">
+                            Save Outfit
+                        </button>
+                    </div>
+
+                    <div class="outfit-selector">
+                        <h2>Select Your Pieces</h2>
+
+                        <div id="outfit-categories"></div>
+                        <div id="outfit-items"></div>
+
+                    </div>
+
+                </div>
+
+                <div class="tryon-box">
+                    <h2>Visualise Your Look</h2>
+                    <p>Upload a full-body picture to preview your styling.</p>
+
+                    <input type="file" id="tryon-upload"
+                        accept="image/*">
+
+                    <img id="tryon-preview" alt="Your uploaded photo">
+                </div>
+
+                <div id="style-suggestions"></div>
+
+            </section>
+
+
+            <!-- DISCOVER -->
+
+            <section id="discover" class="app-section">
+
+                <div class="section-intro">
+                    <p class="eyebrow">FIND YOUR NEXT LOOK</p>
+                    <h1>Discover</h1>
+                    <p>Explore fashion inspiration and save the looks you love.</p>
+                </div>
+
+                <div class="discover-filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="casual">Casual</button>
+                    <button class="filter-btn" data-filter="classy">Classy</button>
+                    <button class="filter-btn" data-filter="streetwear">Streetwear</button>
+                    <button class="filter-btn" data-filter="vintage">Vintage</button>
+                </div>
+
+                <div id="discover-grid" class="inspiration-grid"></div>
+
+            </section>
+
+
+            <!-- STYLE SEARCH -->
+
+            <section id="style-search" class="app-section">
+
+                <div class="section-intro">
+                    <p class="eyebrow">YOUR STYLE, YOUR WAY</p>
+                    <h1>Style Search</h1>
+                    <p>Find outfit inspiration for every mood and occasion.</p>
+                </div>
+
+                <div class="search-container">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <input type="search" id="style-search-input"
+                        placeholder="Try autumn outfits, casual looks, party wear...">
+                </div>
+
+                <div class="search-filters">
+                    <select id="season-filter">
+                        <option value="">All Seasons</option>
+                        <option>Summer</option>
+                        <option>Winter</option>
+                        <option>Spring</option>
+                        <option>Autumn</option>
+                    </select>
+
+                    <select id="occasion-filter">
+                        <option value="">All Occasions</option>
+                        <option>University</option>
+                        <option>Casual</option>
+                        <option>Party</option>
+                        <option>Office</option>
+                        <option>Date</option>
+                        <option>Travel</option>
+                    </select>
+                </div>
+
+                <div id="search-results"></div>
+
+            </section>
+
+
+            <!-- MY WARDROBE -->
+
+            <section id="wardrobe" class="app-section">
+
+                <div class="section-intro">
+                    <p class="eyebrow">EVERY PIECE HAS A STORY</p>
+                    <h1>My Wardrobe</h1>
+                    <p>Keep all your favourite clothing pieces in one place.</p>
+                </div>
+
+                <button id="add-item-btn" class="primary-btn">
+                    <i class="fa-solid fa-plus"></i> Add Clothing
+                </button>
+
+                <div id="wardrobe-form-container" hidden>
+
+                    <form id="wardrobe-form">
+
+                        <h2>Add a Clothing Item</h2>
+
+                        <label for="item-name">Item Name</label>
+                        <input type="text" id="item-name"
+                            placeholder="e.g. Brown Cardigan" required>
+
+                        <label for="item-category">Category</label>
+                        <select id="item-category" required>
+                            <option value="">Choose Category</option>
+                            <option>Tops</option>
+                            <option>Bottoms</option>
+                            <option>Outerwear</option>
+                            <option>Knitwear</option>
+                            <option>Dresses</option>
+                            <option>Shoes</option>
+                            <option>Accessories</option>
+                            <option>Other</option>
+                        </select>
+
+                        <label for="item-colour">Colour</label>
+                        <input type="text" id="item-colour"
+                            placeholder="e.g. Chocolate Brown">
+
+                        <label for="item-season">Season</label>
+                        <select id="item-season">
+                            <option value="">All Seasons</option>
+                            <option>Summer</option>
+                            <option>Winter</option>
+                            <option>Spring</option>
+                            <option>Autumn</option>
+                        </select>
+
+                        <label for="item-image">Clothing Image</label>
+                        <input type="file" id="item-image" accept="image/*">
+
+                        <button type="submit" class="primary-btn">
+                            Save Clothing
+                        </button>
+
+                        <button type="button" id="cancel-item-btn"
+                            class="back-btn">
+                            Cancel
+                        </button>
+
+                    </form>
+
+                </div>
+
+                <div class="wardrobe-toolbar">
+                    <input type="search" id="wardrobe-search"
+                        placeholder="Search your wardrobe...">
+
+                    <select id="wardrobe-filter">
+                        <option value="">All Categories</option>
+                        <option>Tops</option>
+                        <option>Bottoms</option>
+                        <option>Outerwear</option>
+                        <option>Knitwear</option>
+                        <option>Dresses</option>
+                        <option>Shoes</option>
+                        <option>Accessories</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+                <div id="wardrobe-grid" class="wardrobe-grid"></div>
+
+            </section>
+
+
+            <!-- OUTFIT PLANNER -->
+
+            <section id="planner" class="app-section">
+
+                <div class="section-intro">
+                    <p class="eyebrow">PLAN AHEAD, DRESS BETTER</p>
+                    <h1>Outfit Planner</h1>
+                    <p>Organise what you want to wear for your upcoming plans.</p>
+                </div>
+
+                <form id="planner-form">
+
+                    <label for="plan-date">Date</label>
+                    <input type="date" id="plan-date" required>
+
+                    <label for="plan-outfit">Outfit</label>
+                    <select id="plan-outfit" required>
+                        <option value="">Select a saved outfit</option>
+                    </select>
+
+                    <label for="plan-occasion">Occasion</label>
+                    <input type="text" id="plan-occasion"
+                        placeholder="e.g. University, Party, Date">
+
+                    <button type="submit" class="primary-btn">
+                        Add to Planner
+                    </button>
+
+                </form>
+
+                <div id="planner-list"></div>
+
+            </section>
+
+
+            <!-- FAVOURITES -->
+
+            <section id="favourites" class="app-section">
+
+                <div class="section-intro">
+                    <p class="eyebrow">YOUR MOST LOVED LOOKS</p>
+                    <h1>Favourites</h1>
+                    <p>All your saved fashion inspiration and outfits.</p>
+                </div>
+
+                <div id="favourites-grid" class="inspiration-grid"></div>
+
+            </section>
+
+
+            <!-- PROFILE -->
+
+            <section id="profile" class="app-section">
+
+                <div class="section-intro">
+                    <p class="eyebrow">GET TO KNOW YOURSELF</p>
+                    <h1>My Profile</h1>
+                    <p>Your personal style information and preferences.</p>
+                </div>
+
+                <div id="profile-details"></div>
+
+                <button id="edit-profile-btn" class="primary-btn">
+                    Edit Style Profile
+                </button>
+
+            </section>
+
+        </main>
+
+    </section>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
